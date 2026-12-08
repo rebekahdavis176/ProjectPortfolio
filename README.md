@@ -1,2 +1,2 @@
 # ProjectPortfolio
-Collection of lab projects both currently in progress and finished.
+A collection of lab projects both currently in progress and finished.
